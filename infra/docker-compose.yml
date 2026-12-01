@@ -13,7 +13,7 @@ networks:
 
 services:
   mysql:
-    image: mysql:8.4.11@sha256:0f51e63e537a1f176423fa03ef559aabe6fa4372a53160a44bc7e75da7d15364
+    image: mysql:8.4.13.1@sha256:8c233bad33d520a7aae1c1e619c3a9775f4a1ba2d463d692fada04ec7f40be00
     environment:
       MYSQL_DATABASE: commerce
       MYSQL_USER: commerce
