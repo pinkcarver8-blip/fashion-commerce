@@ -80,7 +80,7 @@ services:
 
   # 가짜 메일함(R1-01 가입 인증 메일, 2026-11-28 사용자 결정). 보낸 메일은 http://localhost:8025 에서 본다. 밖으로 메일을 보내지 않는다.
   mailpit:
-    image: axllent/mailpit:v1.34.0@sha256:23a2ef85bc50853ab3093645d1d64679afd8887e89da5e48a88940c172591a4e
+    image: axllent/mailpit:v1.34.1@sha256:1c0beb8db617aa61841cfcbb166529a6c246f606059038e3b0bf08d609fbfb3d
     environment:
       TZ: UTC
     ports:
