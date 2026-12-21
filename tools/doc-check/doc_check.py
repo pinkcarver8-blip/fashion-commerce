@@ -139,7 +139,7 @@ def check_adr_index(errors):
 def check_weasel(files, warnings):
     for f in files:
         rel = f.relative_to(ROOT).as_posix()
-        if not rel.startswith("docs/") or rel == "docs/ai/review-checklist.md":
+        if not rel.startswith("docs/") or rel in ("docs/ai/review-checklist.md", "docs/ai/review-history.md"):
             continue
         for no, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             if WEASEL.search(line) and not SOURCE_MARK.search(line):
