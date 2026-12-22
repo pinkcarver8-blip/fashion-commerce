@@ -23,7 +23,7 @@ plugins {
 	id 'org.springframework.boot' version '4.2.0'
 	id 'io.spring.dependency-management' version '1.1.7'
 	// 자바 코드 형식 검사(ADR-010: google-java-format AOSP). CI가 spotlessCheck를 돌린다(R0-08).
-	id 'com.diffplug.spotless' version '8.11.0'
+	id 'com.diffplug.spotless' version '8.12.0'
 }
 
 group = 'io.github.pinkcarver8_blip'
@@ -47,7 +47,7 @@ dependencyLocking {
 }
 
 // Boot가 관리하지 않는 라이브러리는 버전을 직접 고정한다.
-def querydslVersion = '7.7'     // OpenFeign 포크(ADR-007). Boot의 querydsl.version(5.1.0)은 원본 것이다
+def querydslVersion = '7.8.2'     // OpenFeign 포크(ADR-007). Boot의 querydsl.version(5.1.0)은 원본 것이다
 def archunitVersion = '1.5.1'
 
 // lombok.config 시험(LombokConfigTest)이 쓰는 Lombok jar. 테스트 실행 클래스패스에는 넣지 않는다.
