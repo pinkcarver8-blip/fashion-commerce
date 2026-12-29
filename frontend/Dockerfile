@@ -1,5 +1,5 @@
 # 고객 앱(store)·관리자 앱(admin)을 빌드해 Nginx 하나로 서빙한다(ADR-009). 이미지는 판 번호 + 지문으로 고정(A5-12).
-FROM node:24.22.3-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 AS build
+FROM node:24.24.0-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f AS build
 WORKDIR /src
 # pnpm은 package.json의 packageManager(판 번호 + sha512 지문)대로 Corepack이 받아 확인한다.
 RUN corepack enable
